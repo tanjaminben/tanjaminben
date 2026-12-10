@@ -1,3 +1,5 @@
+Technical Privacy Program Manager. I turn privacy requirements into practical tools, product decisions, and clear experiences.
+
 [![Ben Tan's portfolio introduction beside the Bending Machine on the landing page.](images/landing.png)](https://ben-tan.com/)
 
 <p>
@@ -19,7 +21,7 @@
 
 ## Art and play
 
-[Explore the Bending Machine](https://ben-tan.com/machine/) · [Comic Panels](https://ben-tan.com/guides/comic-panels/) · [Movie Posters](https://ben-tan.com/guides/movie-posters/) · [Stickers](https://ben-tan.com/stickers/)
+[Explore the Bending Machine](https://ben-tan.com/machine/) · [Comic Panels](https://ben-tan.com/guides/comic-panels/) · [Movie Posters](https://ben-tan.com/guides/movie-posters/) · [Stickers](https://ben-tan.com/stickers/) · [Meet Doris](https://ben-tan.com/meet-doris/) · [CUL-DE-SMACK](https://github.com/tanjaminben/culdesmack) · [SWIVEL](https://github.com/tanjaminben/swivel)
 
 
 
