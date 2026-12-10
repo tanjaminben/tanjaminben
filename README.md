@@ -11,7 +11,7 @@ Technical Privacy Program Manager. I turn privacy requirements into practical to
 ## Privacy tools
 
 - [Test Data Generator](https://ben-tan.com/tools/test-data-generator/) — Generate realistic US sample contacts for demos, forms, and QA.
-- [PII Redactorium](https://ben-tan.com/tools/pii-deidentifier/) — Find likely personal information in files and review how it is treated.
+- [PII Redactorium](https://ben-tan.com/tools/pii-redactorium/) — Find likely personal information in files and review how it is treated.
 - [Privacy Decision Guides](https://ben-tan.com/tools/privacy-decisions/) — Work through privacy questions with reasoning and source links.
 
 ## Guides and study
